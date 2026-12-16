@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="186" viewBox="0 0 442 186" role="img" aria-label="7DiscImageStudio — Burn pictures directly onto the data side of CD-Rs using your drive&apos;s laser — raw DAO, 638 KB binary.">
+  
+  <defs>
+    <linearGradient id="pds-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07120c"/>
+      <stop offset="55%" stop-color="#050b08"/>
+      <stop offset="100%" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="pds-glow-tl" cx="10%" cy="0%" r="58%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pds-glow-br" cx="95%" cy="100%" r="52%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pds-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f6b47"/>
+      <stop offset="45%" stop-color="#0f3322"/>
+      <stop offset="100%" stop-color="#195538"/>
+    </linearGradient>
+    <filter id="pds-bloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="pds-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#4dff9e" fill-opacity="0.025"/>
+    </pattern>
+  </defs>
+  <g transform="translate(0,0)"><rect x="0.75" y="0.75" width="440.5" height="184.5" rx="14" fill="url(#pds-bg)" stroke="url(#pds-border)" stroke-width="1.2"/><rect x="1" y="1" width="440" height="184" rx="14" fill="url(#pds-glow-tl)"/><rect x="1" y="1" width="440" height="184" rx="14" fill="url(#pds-glow-br)"/><rect x="1" y="1" width="440" height="184" rx="14" fill="url(#pds-scan)"/><g stroke="#22c57e" stroke-opacity="0.45" stroke-width="1.2" fill="none"><path d="M10 19 V10 H19"/><path d="M423 10 H432 V19"/><path d="M10 167 V176 H19"/><path d="M423 176 H432 V167"/></g></g>
+  <!-- Top emerald accent line -->
+  <rect x="28" y="0.8" width="116" height="2" rx="1" fill="#4dff9e" fill-opacity="0.72"/>
+
+  <!-- Header -->
+  <text x="22" y="38" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="800" fill="#ebfff4">7DiscImageStudio</text>
+  <rect x="362.4" y="21" width="57.6" height="22" rx="11" fill="#082114" stroke="#1f6d47" stroke-width="0.9"/>
+  <text x="391.2" y="35.5" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.8" font-weight="700" fill="#4dff9e">v0.2.1</text>
+
+  <!-- Subtitle -->
+  <text x="22" y="69" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.2" fill="#a8e3c4">Burn pictures directly onto the data side of CD-Rs</text>
+  <text x="22" y="88" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.2" fill="#77b394">using your drive&apos;s laser — raw DAO, 638 KB binary.</text>
+
+  <!-- Tags -->
+  <rect x="22.0" y="116" width="50.0" height="21" rx="5" fill="#071b11" stroke="#164a30" stroke-width="0.9"/><text x="47.0" y="130" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" fill="#8ce5b7">WIN32</text><rect x="79.0" y="116" width="50.0" height="21" rx="5" fill="#071b11" stroke="#164a30" stroke-width="0.9"/><text x="104.0" y="130" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" fill="#8ce5b7">IMGUI</text><rect x="136.0" y="116" width="69.2" height="21" rx="5" fill="#071b11" stroke="#164a30" stroke-width="0.9"/><text x="170.6" y="130" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" fill="#8ce5b7">SCSI/MMC</text><rect x="212.2" y="116" width="94.8" height="21" rx="5" fill="#071b11" stroke="#164a30" stroke-width="0.9"/><text x="259.6" y="130" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" fill="#8ce5b7">POLAR DITHER</text><rect x="314.0" y="116" width="56.4" height="21" rx="5" fill="#071b11" stroke="#164a30" stroke-width="0.9"/><text x="342.2" y="130" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" fill="#8ce5b7">0 DEPS</text>
+
+  <!-- Divider & Footer Meta -->
+  <line x1="20" y1="149" x2="422" y2="149" stroke="#103221" stroke-width="1"/>
+  <circle cx="28" cy="167" r="4" fill="#f34b7d"/>
+  <text x="38" y="170.5" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.4" font-weight="600" fill="#b9ebd0">C++</text>
+
+  <text x="148" y="170.5" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.4" fill="#7ff2b5">★ 3</text>
+  <text x="200" y="170.5" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.4" fill="#6ca88a">3 releases</text>
+
+  <text x="420" y="170.5" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.4" font-weight="700" fill="#4dff9e">Open repo ↗</text>
+</svg>

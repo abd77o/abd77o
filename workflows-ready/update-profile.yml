@@ -1,0 +1,43 @@
+name: Update Profile Stats & SVGs
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/update_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate live profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/update_profile.py
+
+      - name: Commit & push updated SVGs
+        run: |
+          if git diff --quiet assets/; then
+            echo "No changes to profile SVGs."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-panel.svg assets/contributions.svg assets/project-devanvil.svg assets/project-7disc.svg
+          git commit -m "chore(profile): auto-update live stats & contribution heatmap"
+          git push

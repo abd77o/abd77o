@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img" aria-label="Footer">
+  
+  <defs>
+    <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07120c"/>
+      <stop offset="55%" stop-color="#050b08"/>
+      <stop offset="100%" stop-color="#030806"/>
+    </linearGradient>
+    <radialGradient id="ft-glow-tl" cx="12%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ft-glow-br" cx="95%" cy="100%" r="50%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ft-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f6b47"/>
+      <stop offset="45%" stop-color="#0f3322"/>
+      <stop offset="100%" stop-color="#195538"/>
+    </linearGradient>
+    <filter id="ft-bloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="ft-softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="ft-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#4dff9e" fill-opacity="0.028"/>
+    </pattern>
+  </defs>
+  <defs>
+    <style>
+      @keyframes ftBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .ft-cur { animation: ftBlink 1.1s steps(1) infinite; }
+    </style>
+  </defs>
+  
+  <rect x="0.75" y="0.75" width="898.5" height="60.5" rx="12" fill="url(#ft-bg)" stroke="url(#ft-border)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="60" rx="12" fill="url(#ft-glow-tl)"/>
+  <rect x="1" y="1" width="898" height="60" rx="12" fill="url(#ft-glow-br)"/>
+  <rect x="1" y="1" width="898" height="60" rx="12" fill="url(#ft-scan)"/>
+  <g stroke="#22c57e" stroke-opacity="0.48" stroke-width="1.2" fill="none"><path d="M10 20 V10 H20"/><path d="M880 10 H890 V20"/><path d="M10 42 V52 H20"/><path d="M880 52 H890 V42"/></g>
+  <text x="30" y="35" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.2" fill="#6ca88a"><tspan fill="#4dff9e" font-weight="700">EOF</tspan> · abd77o/abd77o · Building zero-dependency software from Egypt<tspan class="ft-cur" fill="#4dff9e"> █</tspan></text>
+  <text x="870" y="35" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.4" fill="#4d8568">AUTO-UPDATED DAILY VIA <tspan fill="#7ef5b5">GITHUB ACTIONS</tspan></text>
+</svg>
