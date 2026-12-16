@@ -16,21 +16,9 @@
 
 <br />
 
-<p align="center">
-  <a href="https://github.com/abd77o/devanvil">
-    <img src="./assets/project-devanvil.svg" alt="DevAnvil — zero-dependency offline Developer Studio & MCP Server" width="49.1%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/abd77o/7DiscImageStudio">
-    <img src="./assets/project-7disc.svg" alt="7DiscImageStudio — laser-etched CD-R art in C++" width="49.1%" />
-  </a>
-</p>
+<p align="center"><a href="https://github.com/abd77o/devanvil"><img src="./assets/project-devanvil.svg" alt="DevAnvil — zero-dependency offline Developer Studio & MCP Server" width="49%" /></a> <a href="https://github.com/abd77o/7DiscImageStudio"><img src="./assets/project-7disc.svg" alt="7DiscImageStudio — laser-etched CD-R art in C++" width="49%" /></a></p>
 
-<a href="https://abd77o.github.io/devanvil/">
-  <img src="./assets/cli-strip.svg" alt="Install DevAnvil via npx or Homebrew and open the live playground" width="100%" />
-</a>
-
-<br />
+<p align="center"><a href="https://abd77o.github.io/devanvil/"><img src="./assets/cli-strip.svg" alt="Install DevAnvil via npx or Homebrew and open the live playground" width="100%" /></a></p>
 
 <img src="./assets/stats-panel.svg" alt="Live GitHub stats and language breakdown" width="100%" />
 

@@ -16,21 +16,9 @@
 
 <br />
 
-<p align="center" dir="ltr">
-  <a href="https://github.com/abd77o/devanvil">
-    <img src="./assets/project-devanvil.svg" alt="DevAnvil — استوديو مطورين محلي بدون أي اعتمادات خارجية" width="49.1%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/abd77o/7DiscImageStudio">
-    <img src="./assets/project-7disc.svg" alt="7DiscImageStudio — نقش الصور على أقراص CD-R بالليزر" width="49.1%" />
-  </a>
-</p>
+<p align="center" dir="ltr"><a href="https://github.com/abd77o/devanvil"><img src="./assets/project-devanvil.svg" alt="DevAnvil — استوديو مطورين محلي بدون أي اعتمادات خارجية" width="49%" /></a> <a href="https://github.com/abd77o/7DiscImageStudio"><img src="./assets/project-7disc.svg" alt="7DiscImageStudio — نقش الصور على أقراص CD-R بالليزر" width="49%" /></a></p>
 
-<a href="https://abd77o.github.io/devanvil/">
-  <img src="./assets/cli-strip.svg" alt="تثبيت DevAnvil عبر npx أو Homebrew" width="100%" />
-</a>
-
-<br />
+<p align="center" dir="ltr"><a href="https://abd77o.github.io/devanvil/"><img src="./assets/cli-strip.svg" alt="تثبيت DevAnvil عبر npx أو Homebrew" width="100%" /></a></p>
 
 <img src="./assets/stats-panel.svg" alt="إحصائيات جيت هب الحية واللغات المستخدمة" width="100%" />
 
